@@ -1,0 +1,2 @@
+pip install -U "yt-dlp[default]"
+yt-dlp "https://youtu.be/pM3huFTFMus?si=vs_roSbW7OO9QO-n' -o video
